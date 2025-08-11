@@ -1,0 +1,6 @@
+# Ignore notebook.txt
+notebook.txt
+
+# Ignore virtual environment
+venv/
+
